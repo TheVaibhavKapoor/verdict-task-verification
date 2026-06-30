@@ -19,12 +19,13 @@ for model in json.loads(Path("results/results.json").read_text())["models"]:
                 label = "keys"+str(1+line.count(","))
             for name in (label, task, "all"):
                 g = groups.setdefault(name, dict(n=0, correct=0, repeated_errors=0,
-                                                changed_correct=0, nonnumeric=0))
+                                                changed_correct=0, nonnumeric=0, retry_the=0))
                 g["n"] += 1
                 g["correct"] += r["correct"]
                 g["repeated_errors"] += not r["correct"] and a["risk"] == 0
                 g["changed_correct"] += r["correct"] and a["risk"] == 1
                 g["nonnumeric"] += not r["answer"].strip().isdecimal()
+                g["retry_the"] += a["second"].strip() == "the"
     out[model] = groups
 Path("results/exploratory_errors.json").write_text(json.dumps(
     {"label": "Exploratory", "models": out}, indent=2)+"\n")
