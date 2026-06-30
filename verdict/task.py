@@ -36,9 +36,10 @@ def items(task, split, n, level):
         rows = [addition(*pair) for pair in pairs]
     elif task == "lookup":
         while len(rows) < n:
-            keys = "ABCD"[:level]
+            length = (3 + len(rows) % 2) if level == "mixed" else level
+            keys = "ABCD"[:length]
             values = list(zip(keys, rng.sample(range(10, 100), len(keys))))
-            row = lookup(values, rng.randrange(level))
+            row = lookup(values, rng.randrange(length))
             if row not in rows:
                 rows.append(row)
     else:
