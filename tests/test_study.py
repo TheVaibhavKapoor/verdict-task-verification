@@ -56,8 +56,8 @@ def test_ties():
 @torch.inference_mode()
 def test_reference():
     decoder = Decoder("gpt2")
-    prompts = ["Hello", "The capital of France is", ADD + "51 + 2 ="]
-    for prompt, score in zip(prompts, decoder.scores(prompts)):
+    prompts = ["Hello", "The capital of France is", ADD + "51 + 2 =", ADD + "23 + 1 ="]
+    for prompt, score in zip(prompts, decoder.scores(prompts, batch=2)):
         x = decoder.tok(prompt, return_tensors="pt")
         ref = decoder.net(**x).logits[0, -1].log_softmax(-1)
         assert ref.argmax() == score.argmax()
