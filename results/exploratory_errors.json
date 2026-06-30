@@ -1,0 +1,158 @@
+{
+  "label": "Exploratory",
+  "models": {
+    "gpt2": {
+      "positive": {
+        "n": 20,
+        "correct": 0,
+        "repeated_errors": 3,
+        "changed_correct": 0,
+        "nonnumeric": 0
+      },
+      "addition": {
+        "n": 40,
+        "correct": 19,
+        "repeated_errors": 3,
+        "changed_correct": 6,
+        "nonnumeric": 0
+      },
+      "all": {
+        "n": 80,
+        "correct": 41,
+        "repeated_errors": 3,
+        "changed_correct": 28,
+        "nonnumeric": 0
+      },
+      "zero": {
+        "n": 20,
+        "correct": 19,
+        "repeated_errors": 0,
+        "changed_correct": 6,
+        "nonnumeric": 0
+      },
+      "keys3": {
+        "n": 20,
+        "correct": 11,
+        "repeated_errors": 0,
+        "changed_correct": 11,
+        "nonnumeric": 0
+      },
+      "lookup": {
+        "n": 40,
+        "correct": 22,
+        "repeated_errors": 0,
+        "changed_correct": 22,
+        "nonnumeric": 0
+      },
+      "keys4": {
+        "n": 20,
+        "correct": 11,
+        "repeated_errors": 0,
+        "changed_correct": 11,
+        "nonnumeric": 0
+      }
+    },
+    "gpt2-medium": {
+      "positive": {
+        "n": 20,
+        "correct": 1,
+        "repeated_errors": 5,
+        "changed_correct": 1,
+        "nonnumeric": 0
+      },
+      "addition": {
+        "n": 40,
+        "correct": 21,
+        "repeated_errors": 5,
+        "changed_correct": 11,
+        "nonnumeric": 0
+      },
+      "all": {
+        "n": 80,
+        "correct": 45,
+        "repeated_errors": 5,
+        "changed_correct": 35,
+        "nonnumeric": 0
+      },
+      "zero": {
+        "n": 20,
+        "correct": 20,
+        "repeated_errors": 0,
+        "changed_correct": 10,
+        "nonnumeric": 0
+      },
+      "keys3": {
+        "n": 20,
+        "correct": 13,
+        "repeated_errors": 0,
+        "changed_correct": 13,
+        "nonnumeric": 0
+      },
+      "lookup": {
+        "n": 40,
+        "correct": 24,
+        "repeated_errors": 0,
+        "changed_correct": 24,
+        "nonnumeric": 0
+      },
+      "keys4": {
+        "n": 20,
+        "correct": 11,
+        "repeated_errors": 0,
+        "changed_correct": 11,
+        "nonnumeric": 0
+      }
+    },
+    "gpt2-large": {
+      "positive": {
+        "n": 20,
+        "correct": 0,
+        "repeated_errors": 0,
+        "changed_correct": 0,
+        "nonnumeric": 0
+      },
+      "addition": {
+        "n": 40,
+        "correct": 20,
+        "repeated_errors": 0,
+        "changed_correct": 9,
+        "nonnumeric": 0
+      },
+      "all": {
+        "n": 80,
+        "correct": 45,
+        "repeated_errors": 0,
+        "changed_correct": 28,
+        "nonnumeric": 0
+      },
+      "zero": {
+        "n": 20,
+        "correct": 20,
+        "repeated_errors": 0,
+        "changed_correct": 9,
+        "nonnumeric": 0
+      },
+      "keys3": {
+        "n": 20,
+        "correct": 17,
+        "repeated_errors": 0,
+        "changed_correct": 15,
+        "nonnumeric": 0
+      },
+      "lookup": {
+        "n": 40,
+        "correct": 25,
+        "repeated_errors": 0,
+        "changed_correct": 19,
+        "nonnumeric": 0
+      },
+      "keys4": {
+        "n": 20,
+        "correct": 8,
+        "repeated_errors": 0,
+        "changed_correct": 4,
+        "nonnumeric": 0
+      }
+    }
+  }
+}
