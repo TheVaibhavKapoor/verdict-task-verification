@@ -1,0 +1,45 @@
+{
+  "seconds": 0.2236134709999078,
+  "rows": [
+    {
+      "second": " 19",
+      "risk": 1
+    },
+    {
+      "second": " 39",
+      "risk": 1
+    },
+    {
+      "second": " 24",
+      "risk": 1
+    },
+    {
+      "second": " 82",
+      "risk": 0
+    },
+    {
+      "second": " 15",
+      "risk": 1
+    },
+    {
+      "second": " 57",
+      "risk": 0
+    },
+    {
+      "second": " 33",
+      "risk": 0
+    },
+    {
+      "second": " 67",
+      "risk": 1
+    },
+    {
+      "second": " 36",
+      "risk": 0
+    },
+    {
+      "second": " 28",
+      "risk": 1
+    }
+  ]
+}
