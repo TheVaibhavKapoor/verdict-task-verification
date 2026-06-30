@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+.venv/
+.cache/
+*.bin
+*.safetensors
+*.pt
+*.tmp
