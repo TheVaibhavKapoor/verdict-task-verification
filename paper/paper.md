@@ -222,7 +222,7 @@ Finally, a gate trades throughput for accuracy. Even the strongest selected poli
 
 ## 8 Conclusion
 
-In this proxy, asking GPT-2 to endorse its answer was actively misleading. Repeating the task with a changed prompt improved ranking over that weak comparator but fell short of the registered target. The original token probability improved selective accuracy in both runs. These results support selective review under these conditions. It leaves verification of real-world completion open.
+In this proxy, asking GPT-2 to endorse its answer was actively misleading. Repeating the task with a changed prompt improved ranking over that weak comparator but fell short of the registered target. The original token probability improved selective accuracy in both runs. These results support selective review under these conditions. Verification of real-world completion remains open.
 
 <div class="next"></div>
 
