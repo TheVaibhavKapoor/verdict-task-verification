@@ -69,3 +69,8 @@ for name, model in zip(names, models.values()):
     w = model["winner"]
     lines.append(f'|{name}|{fmt(data["recheck-self_auc"])}|{w}|{fmt(data[w+"_gain50"])}|')
 (paper / "tables.md").write_text("\n".join(lines)+"\n")
+
+# From the repository root, rebuild the two-run report when both archives exist.
+if Path("results/exploratory_comparison.json").exists():
+    from scripts.comparison import render
+    render()
