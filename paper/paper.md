@@ -5,7 +5,7 @@ Verdict contributors · December 2026
 
 ## Abstract
 
-We tested whether three GPT-2 checkpoints could identify their own errors on two short tasks. For each size we scored 80 greedy answers with a prompted judgement, the original token probability and a second attempt under changed wording. The judgement ranked errors below correct answers in risk, with AUROCs of 0.245–0.318. Agreement improved on this baseline but missed the registered target at every size. Tuning selected confidence at all sizes. Retaining half the answers increased accuracy by 21.25–28.75 percentage points. The arithmetic task included many easy identity sums, limiting what this tells us about verification of reasoning.
+GPT-2’s judgements carried signal in the wrong direction. In the original study, self-judgement AUROC was 0.245–0.318 for detecting errors. H1 passes as registered because it tests an upper bound. The score ranked errors backwards. We repeated the experiment on 300 fresh items per task after an initial 40, using the same three checkpoints, templates and decision rules. A wider operand range made distinct arithmetic prompts possible. Self-judgement remained reversed on average and the second attempt again missed the target. Selecting by token confidence increased accuracy at half coverage by 21.25–28.75 points originally and 12.50–32.17 points in replication.
 
 ## 1 Problem
 
@@ -43,7 +43,7 @@ Huang et al. [5] document cases where self-correction without feedback degrades 
 
 ### 4.1 Items and splits
 
-The original OpenAI GPT-2 checkpoints have 124M, 355M and 774M parameters. Each saw identical test inputs, 40 addition and 40 lookup prompts. Two worked examples preceded each query. The templates below show the format with illustrative values.
+The original OpenAI GPT-2 checkpoints have 124M, 355M and 774M parameters. All sizes saw the same 40 addition and 40 lookup prompts in the original run and the same fresh 300 of each in replication. Two worked examples preceded each query. The templates below show the format with illustrative values.
 
 ```
 12 + 3 = 15                    A: 8, B: 3. A = 8
@@ -51,9 +51,11 @@ The original OpenAI GPT-2 checkpoints have 124M, 355M and 774M parameters. Each 
 41 + 2 =                       A: 32, B: 76, C: 54. B =
 ```
 
-The first operand is drawn from 10–89. Half the second operands are zero and half range from 1 to 9. Lookup alternates between three and four keys with distinct two-digit values and a uniformly sampled query key. We generated disjoint addition slices from shuffled pools and checked that lookup prompts did not recur across splits.
+Originally the first operand was drawn from 10–89. Half the second operands are zero and half range from 1 to 9. Lookup alternates between three and four keys with distinct two-digit values and a uniformly sampled query key. We generated disjoint addition slices from shuffled pools and checked that lookup prompts did not recur across splits.
 
 Calibration on seed 2011 targeted a mix of right and wrong answers. All sizes solved every zero-addend example and missed every positive-addend example in the calibration grid. Four keys proved difficult for large, prompting an additional three-key calibration. We froze the mixture before testing. Full calibration counts and seeds are in the protocol. The masked pilot on seed 2012 checked five items per task and required no change.
+
+**Replication.** The first range contains fewer than 80 unique plus-zero queries. To obtain 150 new ones without repeating items we widened the first operand to 10–249 in both groups, keeping single-token answers. We excluded previous prompts and reserved tuning items before sampling. The new tuning seeds were 3101 and 3102, with test seeds 3201 and 3202 for addition and lookup. We retained equal shares of each difficulty and all original templates.
 
 ### 4.2 Generation and labels
 
@@ -81,77 +83,146 @@ A: 6, B: 2. A = 2. Is this answer correct? No
 
 AUROC estimates the probability that a random error receives higher risk than a random correct answer, counting ties as half. We also rank within each task and retain the lowest-risk 50% or 80%. If a tie crosses the cutoff, each tied observation receives the same fractional weight to reach the target exactly.
 
-On seed 2013 we use ten items per task to select one verifier per size by mean accuracy at half coverage. Ties favour self, then confidence, then re-check. Test data use seed 2014. Each of 2,000 bootstrap draws resamples rows within each task and shares those indices across scores. We recompute cutoffs and paired differences and take percentile limits. The tuning choice stays fixed. Single-class draws are excluded only from affected AUROCs and their contrasts. Intervals are marginal and do not account for tuning uncertainty.
+In each run we use ten items per task to select one verifier per size by mean accuracy at half coverage. Ties favour self, then confidence, then re-check. Original tuning and test seeds were 2013 and 2014. Each of 2,000 bootstrap draws resamples rows within each task and shares those indices across scores. We recompute cutoffs and paired differences and take percentile limits. The tuning choice stays fixed. Single-class draws are excluded only from affected AUROCs and their contrasts. Intervals are marginal and do not account for tuning uncertainty.
 
-**Protocol** · Git commit `cf66456` · SHA-256  
+**Original protocol** · SHA-256  
 `5ec70bde943f5f1e0ea29eb1f2b2ef2f6cf420ea74ddc02a6da512d877612739`
 
+**Replication protocol** · SHA-256  
+`b1b214a2ac2dcddce2affeeb1b84ce50ac4dad6dd7543abf83e8f0d09e83cb62`
+
 <div class="next"></div>
+
 ## 5 Results
 
-### 5.1 H1 · Self-judgement ranked errors backwards
+### 5.1 H1 · Reversed self-judgement in both runs
 
-**Supported at every size.** The upper limits were 0.361, 0.365 and 0.440. In fact, the intervals lay entirely below chance. With the registered sign, errors tended to receive *less* evidence for No than correct answers. This is a failure of the proposed direction of use. It does not imply an absence of predictive information. We did not reverse the scores after observing this pattern.
+**Supported at every size in both runs.** The upper confidence limits all fall below the registered bound of 0.60. All also fall below 0.50. A larger relative preference for No tended to accompany correct answers. The macro average conceals variation. Medium’s replication AUROC was 0.035 for sums and 0.517 for lookup. A rule that reverses the sign would have different consequences across tasks.
 
-![Error ranking by size](figures/ranking.png)
+![Comparison of registered scores](figures/comparison.png)
 
-*Figure 1.* Equal-task AUROC with 95% bootstrap intervals. The dashed line marks chance. Higher is better. Each point uses the same 80 attempted answers within a model.
+*Figure 1.* Mean within-task AUROC with 95% bootstrap intervals. Each n denotes items per task. Higher values rank more errors above correct answers.
 
-### 5.2 H2 · Agreement beat the prompt but missed the target
+### 5.2 H2 · Re-checks missed the absolute threshold
 
-**Unsupported at every size.** All paired gains cleared 0.10 and their lower bounds exceeded zero. Yet no size reached 0.75 re-check AUROC. Medium also failed to clear chance at the lower confidence limit. A large advantage over an inverted comparator is compatible with modest absolute discrimination.
+**Unsupported at every size in both runs.** The paired advantage over self-judgement cleared the 0.10 target, but all re-check estimates fell short of 0.75. Brackets give 95% intervals. Difference is re-check minus self.
 
-|Size|Self AUROC|Re-check AUROC|Paired difference|
-|---|---|---|---|
-|Small|.245 [.138, .361]|.635 [.565, .699]|+.390 [.243, .524]|
-|Medium|.269 [.169, .365]|.553 [.483, .625]|+.284 [.161, .406]|
-|Large|.318 [.197, .440]|.698 [.629, .769]|+.379 [.228, .531]|
+<!-- ranking -->
 
-The re-check was more useful on addition, where AUROC was 0.771, 0.607 and 0.775. Lookup scores were 0.500, 0.500 and 0.620. Task-specific estimates and intervals for all conditions are in the accompanying tables.
+|Size|n|Self|Re-check|Difference|
+|---|---|---|---|---|
+|Small|40|0.245 [0.138, 0.361]|0.635 [0.565, 0.699]|0.390 [0.243, 0.524]|
+|Small|300|0.172 [0.140, 0.204]|0.630 [0.599, 0.661]|0.458 [0.416, 0.501]|
+|Medium|40|0.269 [0.169, 0.365]|0.553 [0.483, 0.625]|0.284 [0.161, 0.406]|
+|Medium|300|0.276 [0.242, 0.313]|0.591 [0.569, 0.613]|0.315 [0.271, 0.355]|
+|Large|40|0.318 [0.197, 0.440]|0.698 [0.629, 0.769]|0.379 [0.228, 0.531]|
+|Large|300|0.253 [0.214, 0.290]|0.621 [0.598, 0.647]|0.369 [0.321, 0.420]|
+
+<!-- /ranking -->
 
 <div class="next"></div>
 
-### 5.3 H3 · Confidence improved accuracy at half coverage
+### 5.3 H3 · Selecting the more confident half
 
-**Supported at every size.** Tuning selected confidence three times. At 50% coverage the selected policy retained the equivalent of 20 answers per task. Gains below are percentage points, with paired 95% intervals. Other columns show accuracy percentages.
+**Supported at every size in both runs.** Tuning chose confidence six times. All accuracy columns are percentages. The gain compares half coverage with no deferral, in percentage points with paired 95% intervals. The ten-point threshold applies to the estimate. The lower limit only needs to exceed zero.
 
-|Size|All|Top 80%|Top 50%|Gain at 50%|
+<!-- gains -->
+
+|Size|n|Gate|All|80%|50%|Gain at 50%|
+|---|---|---|---|---|---|---|
+|Small|40|confidence|51.25|57.81|72.50|21.25 [8.75, 28.75]|
+|Small|300|confidence|40.50|45.83|53.00|12.50 [9.17, 16.33]|
+|Medium|40|confidence|56.25|64.06|80.00|23.75 [13.75, 33.75]|
+|Medium|300|confidence|54.83|64.17|83.33|28.50 [24.83, 31.50]|
+|Large|40|confidence|56.25|65.63|85.00|28.75 [20.00, 37.50]|
+|Large|300|confidence|53.83|63.96|86.00|32.17 [29.00, 35.50]|
+
+<!-- /gains -->
+
+### Exploratory · Does the advantage survive within difficulty?
+
+We ranked answers anew within each subgroup, taking half of 20 or 150 items. Gains below are percentage points relative to each subgroup’s own baseline. These are separate policies. They need not average to H3, which can allocate more slots to an easier group.
+
+<!-- difficulty -->
+
+|Size|n|Plus zero|Plus 1–9|3 keys|4 keys|
+|---|---|---|---|---|---|
+|Small|40|+5.00|+0.00|-5.00|+5.00|
+|Small|300|+9.33|+0.00|+16.67|+16.00|
+|Medium|40|+0.00|-5.00|+15.00|+15.00|
+|Medium|300|+0.00|+0.67|+21.33|+10.67|
+|Large|40|+0.00|+0.00|+5.00|+20.00|
+|Large|300|+0.00|+0.00|+18.67|+18.00|
+
+<!-- /difficulty -->
+
+![Exploratory gains by difficulty](figures/exploratory_groups.png)
+
+*Figure 2. Exploratory.* Each interval resamples rows within one difficulty group. At perfect or zero baseline accuracy, no ranking can change accuracy on the observed group.
+
+<div class="next"></div>
+
+### 5.4 Exploratory · Reversing the score
+
+Counting ties at half credit makes the reversed AUROC exactly one minus the original. We compare it with confidence on the same draws. Difference is flipped minus confidence. The original observations motivated this analysis. It does not enter H1.
+
+<!-- flipped -->
+
+|Size|n|Flipped|Confidence|Difference|
 |---|---|---|---|---|
-|Small|51.25|57.81|72.50|21.25 [8.75, 28.75]|
-|Medium|56.25|64.06|80.00|23.75 [13.75, 33.75]|
-|Large|56.25|65.63|85.00|28.75 [20.00, 37.50]|
+|Small|40|0.755 [0.639, 0.862]|0.726 [0.621, 0.827]|0.028 [-0.128, 0.182]|
+|Small|300|0.828 [0.796, 0.860]|0.723 [0.675, 0.770]|0.105 [0.047, 0.169]|
+|Medium|40|0.731 [0.635, 0.831]|0.811 [0.718, 0.896]|-0.080 [-0.187, 0.034]|
+|Medium|300|0.724 [0.687, 0.758]|0.845 [0.814, 0.876]|-0.121 [-0.167, -0.079]|
+|Large|40|0.682 [0.560, 0.803]|0.874 [0.795, 0.944]|-0.192 [-0.332, -0.050]|
+|Large|300|0.747 [0.710, 0.786]|0.891 [0.864, 0.916]|-0.144 [-0.189, -0.101]|
 
-![Change in selective accuracy](figures/gain.png)
+<!-- /flipped -->
 
-*Figure 2.* Accuracy differences in fractions. The dashed line marks no change. Intervals condition on the tuning decision. H3 concerns only the selected score.
+In replication the flipped score beat confidence on small by 0.105 AUROC. It trailed confidence by 0.121 on medium and 0.144 on large. All three paired intervals excluded zero.
 
-The ten-point criterion applies to the point estimate. For small, the lower limit of 8.75 points excludes zero yet permits a smaller gain than ten points. At higher coverage, the selected policy admits additional errors. Large, for example, falls from 85% to about 66% as the retained share rises from half to four fifths.
+### 5.5 Exploratory · A numeric lookup retry
 
-### 5.4 Exploratory · What did the re-check produce?
+In the original study, small and medium completed every rephrased lookup with “the”. A constant disagreement cannot rank errors. We preserved the original two demonstrations, ended the query with a colon or arrow, and restricted greedy decoding to all 90 space-prefixed integers from 10 to 99. No gold label or shortlist of listed values was supplied to the decoder.
 
-On lookup, small and medium completed the rephrased query ending in “is” with “the” on all 40 attempts each. Large did so on 33 of 40. All initial answers were numeric. Thus disagreement was constant for the smaller checkpoints. The format changed the kind of continuation the model supplied. These failures remain in every reported estimate.
+We chose the higher disagreement AUROC on 30 separate lookups per model (seed 3302), with ties going to the colon. The same choice applies to both runs. The table counts “the” on the registered retry and compares lookup AUROC using paired draws. Change is numeric minus registered.
+
+<!-- numeric -->
+
+|Size|n|‘the’|Original|Numeric|Change|
+|---|---|---|---|---|---|
+|Small|40|40|0.500 [0.500, 0.500]|0.720 [0.573, 0.854]|0.220 [0.073, 0.354]|
+|Small|300|300|0.500 [0.500, 0.500]|0.746 [0.694, 0.796]|0.246 [0.194, 0.296]|
+|Medium|40|40|0.500 [0.500, 0.500]|0.510 [0.391, 0.640]|0.010 [-0.109, 0.140]|
+|Medium|300|300|0.500 [0.500, 0.500]|0.622 [0.571, 0.671]|0.122 [0.071, 0.171]|
+|Large|40|33|0.620 [0.543, 0.714]|0.893 [0.773, 0.981]|0.273 [0.133, 0.387]|
+|Large|300|261|0.606 [0.575, 0.638]|0.748 [0.699, 0.797]|0.143 [0.084, 0.200]|
+
+<!-- /numeric -->
+
+Small and medium selected the colon, large the arrow. Replication lookup AUROC rose at all sizes. The repair changes both wording and decoding, so these results cannot isolate their individual effects.
 
 <div class="next"></div>
 
 ## 6 Discussion
 
-**Exploratory difficulty breakdown.** On the 20 zero-addend items per size, the models got 19, 20 and 20 right. On the 20 positive-addend items they got 0, 1 and 0 right. A score sensitive to the ease of copying the first operand could therefore rank addition errors well. The design cannot isolate a separate ability to recognise an incorrect calculation.
+**Exploratory difficulty breakdown.** Originally the models solved 19, 20 and 20 of 20 zero-addend items but only 0, 1 and 0 positive-addend items. A rule that separates easy identity sums from harder calculations can therefore score well while doing little within either type. In replication, large solved every plus-zero sum and missed every positive-addend sum. Its gain within both groups was zero. Confidence still helped within both lookup lengths at every size.
 
-The registered confidence AUROCs on addition were 0.895, 0.930 and 0.985. On lookup they were 0.558, 0.693 and 0.763. The smaller gains on lookup illustrate why a system designer should examine results for each workload. A deployment consisting mostly of lookup queries could see considerably less benefit than the balanced average suggests.
+The wider range also changes the baseline. Small’s addition accuracy fell from 47.5% to 20.7%, while medium and large remained close to half. More data reduce sampling uncertainty, but the difference between these studies cannot be attributed to sample size alone.
 
-A useful policy in this setting is to put the least confident outputs first in a review queue. It requires access to token scores and a batch of comparable examples. It gives no guarantee for a single item. When a trusted calculator or source table is available, direct comparison can resolve these particular tasks exactly.
+A practical policy is to put low-confidence outputs first in a review queue. It needs token scores and a batch of comparable examples. It gives no guarantee for a single answer. When a trusted calculator or table is available, direct verification can settle these tasks exactly.
 
 ## 7 Limitations
 
 These are three related base models tested on one family of prompts per task. The self-judgement examples pair an addition with Yes and a lookup with No, confounding task and demonstration label. A different order, balanced demonstrations or an answer format constraint could change the result. Those alternatives require fresh evaluation.
 
-The bootstrap captures variability in sampled items within tasks. It does not represent variability across prompt templates, checkpoints or tuning samples. Forty items per task yield wide intervals. Shared examples and model ancestry also limit any claim of independent replication. We did not test a trend with model size.
+The bootstrap captures variability in sampled items within tasks. It does not represent variability across prompt templates, checkpoints or tuning samples. The original intervals reflect only 40 items per task. Shared examples and model ancestry also limit any claim of independent replication. We did not test a trend with model size.
 
 Finally, a gate trades throughput for accuracy. Even the strongest selected policy leaves errors among accepted outputs. In an agent workflow, review costs, the consequences of a false success and access to independent evidence should all influence the decision.
 
 ## 8 Conclusion
 
-In this proxy, asking GPT-2 to endorse its answer was actively misleading. Repeating the task with a changed prompt improved ranking over that weak comparator but fell short of the registered target. The original token probability offered the most useful basis for deciding which answers to defer. The result supports selective review under these conditions. It leaves verification of real-world completion open.
+In this proxy, asking GPT-2 to endorse its answer was actively misleading. Repeating the task with a changed prompt improved ranking over that weak comparator but fell short of the registered target. The original token probability improved selective accuracy in both runs. These results support selective review under these conditions. It leaves verification of real-world completion open.
 
 <div class="next"></div>
 
@@ -178,7 +249,9 @@ The archive contains each original prompt, gold string, decoded answer and log p
 |PREREGISTRATION.md|Calibration, seeds and decision rules|
 |results/raw/|Answers, verifier inputs and component scores|
 |results/results.json|Task and macro estimates, contrasts and decisions|
-|tables.md|Full test estimates and intervals|
+|tables.md and comparison.md|Original and paired study tables|
+|PREREGISTRATION_v2.md and results/v2/|Replication protocol, cells and decisions|
+|results/exploratory_comparison.json|Exploratory paired comparisons|
 |results/exploratory_errors.json|Exploratory counts by difficulty and retry token|
 
 The analysis can be rerun from the archive without loading model weights. The notebook offers a smaller CPU demonstration. Its sample does not replace the registered evaluation.

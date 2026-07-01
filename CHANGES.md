@@ -5,3 +5,12 @@
 - We macro-average within-task estimates. H1 tests an upper bound of .60, so an inverted score can pass. H3 selects on separate tuning items. Fractional ties prevent arbitrary choices at coverage cutoffs. The suggested effect thresholds are unchanged.
 - The masked pilot required no changes. We retained every condition, including failed lookup retries. The post-test difficulty and retry breakdown is labelled Exploratory.
 - With no supplied byline or date schedule we used a generic Verdict contributors credit, a local research Git identity and actual commit times. The standalone notebook was run locally with cached weights. Hosted Colab and cold download time remain unverified. The optional videos were omitted. Nothing was published.
+
+## Pre-registered replication
+
+- Kept the original 40-item data, estimates, plots and protocol. Committed the second protocol before generating or scoring 300 new items per task for each model. Separate archives and new seeds preserve both evaluations.
+- Expanded the first operand to 10–249 for both groups because the original range cannot supply 150 fresh plus-zero prompts. Templates, one-token generation, task weights, statistical tests and thresholds remain unchanged. The range shift affects comparability.
+- Clarified H1 throughout. Its upper bound passes when the score points in the wrong direction. Both runs show reversed macro ranking.
+- Added Exploratory paired comparisons of flipped self-judgement with confidence and numeric lookup retries with the registered retry. A separate 30-row tuning split selected the colon for small and medium and the arrow for large. Constrained decoding permits all two-digit values. H2 uses only the original retry.
+- Added Exploratory half-coverage gains within each of four difficulty groups. The within-group analysis removes the gate’s ability to prefer easier groups. It leaves H3 unchanged.
+- Extended the paper, tables, plots, README and tests. The notebook remains a reduced demonstration of the original study. Authorship and history replacement await the owner's name, email and date schedule. No remote publication.
