@@ -1,0 +1,156 @@
+{
+  "label": "Exploratory",
+  "rows": [
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 18, B: 80, C: 22. A:",
+      "second": "18",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 93, C: 87, D: 16. A:",
+      "second": "92",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 31, C: 36. A:",
+      "second": "45",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 25, C: 14, D: 23. C:",
+      "second": "14",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 86, B: 68, C: 28. B:",
+      "second": "86",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 83, C: 56, D: 34. A:",
+      "second": "68",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 70, C: 56. C:",
+      "second": "47",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 81, C: 66, D: 23. D:",
+      "second": "32",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 54, B: 32, C: 75. B:",
+      "second": "32",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 40, C: 82, D: 50. D:",
+      "second": "40",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 35, B: 30, C: 72. A:",
+      "second": "35",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 69, C: 30, D: 32. A:",
+      "second": "63",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 34, B: 81, C: 56. C:",
+      "second": "56",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 43, C: 56, D: 82. D:",
+      "second": "11",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 88, C: 86. B:",
+      "second": "88",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 82, C: 35, D: 61. D:",
+      "second": "61",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 22, C: 50. B:",
+      "second": "88",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 83, C: 31, D: 79. B:",
+      "second": "83",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 24, C: 73. B:",
+      "second": "80",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 37, C: 69, D: 60. A:",
+      "second": "25",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 81, C: 33. A:",
+      "second": "79",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 95, C: 77, D: 45. C:",
+      "second": "82",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 55, C: 56. B:",
+      "second": "41",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 99, C: 31, D: 55. B:",
+      "second": "99",
+      "risk": 1
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 22, B: 37, C: 60. C:",
+      "second": "60",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 54, C: 37, D: 17. D:",
+      "second": "17",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 38, C: 30. A:",
+      "second": "25",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 76, C: 15, D: 43. A:",
+      "second": "55",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 73, B: 56, C: 22. C:",
+      "second": "22",
+      "risk": 0
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 52, C: 40, D: 55. C:",
+      "second": "40",
+      "risk": 1
+    }
+  ],
+  "seconds": 24.909345883000242
+}
