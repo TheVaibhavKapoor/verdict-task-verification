@@ -1,11 +1,11 @@
 # Verdict · Can GPT-2 tell when it is wrong?
 
 **Problem 20   /   Weak verification of task completion**  
-Verdict contributors · December 2026
+Vaibhav Kapoor · July 2026 · v1.1.0
 
 ## Abstract
 
-GPT-2’s judgements carried signal in the wrong direction. In the original study, self-judgement AUROC was 0.245–0.318 for detecting errors. H1 passes as registered because it tests an upper bound. The score ranked errors backwards. We repeated the experiment on 300 fresh items per task after an initial 40, using the same three checkpoints, templates and decision rules. A wider operand range made distinct arithmetic prompts possible. Self-judgement remained reversed on average and the second attempt again missed the target. Selecting by token confidence increased accuracy at half coverage by 21.25–28.75 points originally and 12.50–32.17 points in replication.
+GPT-2’s judgements carried signal in the wrong direction. In the original study, self-judgement AUROC was 0.245–0.318 for detecting errors. H1 passes as registered because it tests an upper bound. We repeated the experiment on 300 fresh items per task after an initial 40, using the same three checkpoints, templates and decision rules. A wider operand range made distinct arithmetic prompts possible. Self-judgement remained reversed on average and the second attempt again missed the target. Selecting by token confidence increased accuracy at half coverage by 21.25–28.75 points originally and 12.50–32.17 points in replication. Exploratory analysis suggests that confidence mostly separated easy plus-zero sums from harder sums in replication (large solved every plus-zero sum and missed every other sum, and within-group gains were near zero except for small’s 9.33-point plus-zero gain), while confidence added 11–21 percentage points within each lookup difficulty group at every size.
 
 ## 1 Problem
 
@@ -208,11 +208,11 @@ Small and medium selected the colon, large the arrow. Replication lookup AUROC r
 
 **Exploratory difficulty breakdown.** Originally the models solved 19, 20 and 20 of 20 zero-addend items but only 0, 1 and 0 positive-addend items. A rule that separates easy identity sums from harder calculations can therefore score well while doing little within either type. In replication, large solved every plus-zero sum and missed every positive-addend sum. Its gain within both groups was zero. Confidence still helped within both lookup lengths at every size.
 
-The wider range also changes the baseline. Small’s addition accuracy fell from 47.5% to 20.7%, while medium and large remained close to half. More data reduce sampling uncertainty, but the difference between these studies cannot be attributed to sample size alone.
-
 A practical policy is to put low-confidence outputs first in a review queue. It needs token scores and a batch of comparable examples. It gives no guarantee for a single answer. When a trusted calculator or table is available, direct verification can settle these tasks exactly.
 
 ## 7 Limitations
+
+After we widened the first operand range to 10–249, small’s addition accuracy fell from 47.5% to 20.7%, below the 30–80% calibration target. The two samples therefore differ in difficulty as well as size.
 
 These are three related base models tested on one family of prompts per task. The self-judgement examples pair an addition with Yes and a lookup with No, confounding task and demonstration label. A different order, balanced demonstrations or an answer format constraint could change the result. Those alternatives require fresh evaluation.
 

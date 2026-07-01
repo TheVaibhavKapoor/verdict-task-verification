@@ -2,7 +2,7 @@
   size: A4; margin: 23mm 22mm 21mm;
   @top-left { content: "VERDICT     /     RESEARCH NOTE     20"; font: bold 8pt sans-serif; color:#006c67; }
   @top-right { content: "TASK VERIFICATION"; font: 8pt sans-serif; color:#496477; }
-  @bottom-left { content: "GPT-2     •     CPU STUDY                                      DEC 2026"; font: 8pt sans-serif; color:#496477 }
+  @bottom-left { content: "GPT-2     •     CPU STUDY                                      JUL 2026"; font: 8pt sans-serif; color:#496477 }
   @bottom-right { content: counter(page) "   /   " counter(pages); font: 9pt sans-serif; color:#006c67 }
 }
 body { color:#192f43; max-width: 750px; margin:3rem auto; padding:0 1rem; font: 17px/1.57 Georgia,serif }

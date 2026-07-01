@@ -2,8 +2,9 @@ cff-version: 1.2.0
 title: "Verdict: Can GPT-2 tell when it is wrong?"
 message: "Please cite this research software and the accompanying paper."
 authors:
-  - name: Verdict contributors
-version: 1.0.0
-date-released: "2026-12-14"
+  - given-names: Vaibhav
+    family-names: Kapoor
+version: 1.1.0
+date-released: "2026-07-30"
 license: MIT
 type: software

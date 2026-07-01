@@ -18,6 +18,8 @@ The original used **40** items per task and size. The replication used **300 fre
 - ❌ **H2 in both runs.** Re-check AUROC was .635, .553, .698 originally and .630, .591, .621 in replication. It beat self-judgement but missed .75 at every size.
 - ✅ **H3 in both runs.** Tuning always selected confidence. At half coverage accuracy improved by 21.25, 23.75, 28.75 points originally and 12.50, 28.50, 32.17 points in replication. All paired 95% intervals excluded zero.
 
+Exploratory analysis suggests that confidence mostly separated easy plus-zero sums from harder sums in replication (large solved every plus-zero sum and missed every other sum, and within-group gains were near zero except for small’s 9.33-point plus-zero gain), while confidence added 11–21 percentage points within each lookup difficulty group at every size.
+
 ### Registered ranking
 
 Difference is re-check minus self AUROC. Brackets throughout give 95% bootstrap intervals.
@@ -222,15 +224,15 @@ Times sum unrounded cell measurements, excluding startup, downloads, calibration
 - `results/raw/` and `results/v2/raw/` each hold 48 ordered JSON cells. `results/exploratory_raw/` contains separate Exploratory tuning and retry records. [results.json](results/results.json) includes intervals and decisions.
 - `paper/`, `literature/`, `notebooks/`, `tests/` and `assets/` contain the report, review, demo, checks and graphics. See [changes](CHANGES.md).
 
-The addition mix contains easy zero-addend items. The Yes and No demonstrations use different tasks. Estimates condition on a small tuning split and one prompt family. Deferral leaves half the requests unresolved. These results do not establish that an agent completed an external action.
+After we widened the first operand range to 10–249, small’s addition accuracy fell from 47.5% to 20.7%, below the 30–80% calibration target. The addition mix contains easy zero-addend items. The Yes and No demonstrations use different tasks. Estimates condition on a small tuning split and one prompt family. Deferral leaves half the requests unresolved. These results do not establish that an agent completed an external action.
 
 ## Citation
 
 ```bibtex
 @misc{verdict2026,
-  author = {{Verdict contributors}},
+  author = {Vaibhav Kapoor},
   title = {Verdict: Can {GPT-2} tell when it is wrong?},
   year = {2026},
-  note = {Research software and paper, version 1.0.0, problem 20}
+  note = {Research software and paper, version 1.1.0, problem 20}
 }
 ```
