@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 64" role="img" aria-label="Verdict">
+<rect width="64" height="64" rx="14" fill="#183449"/>
+<path d="M12 16l19 35 21-35" stroke="#71e4cd" stroke-width="7" fill="none"/>
+<circle cx="31" cy="20" r="5" fill="#ffbb69"/>
+<text x="80" y="49" font-family="DejaVu Sans,sans-serif" font-size="48" font-weight="bold" fill="#13877b">Verdict</text></svg>
