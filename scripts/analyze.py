@@ -22,16 +22,16 @@ def interval(x):
                 valid=len(valid))
 
 
-def read(model, split, task, cell):
-    path = RAW / f"{model}_{split}_{task}_{cell}.json"
+def read(model, split, task, cell, raw):
+    path = raw / f"{model}_{split}_{task}_{cell}.json"
     return json.loads(path.read_text())
 
 
-def task_stats(model, split, task, rng):
-    cells = {c: read(model, split, task, c) for c in ("answer", *CHECKS)}
+def task_stats(model, split, task, rng, raw, test_n):
+    cells = {c: read(model, split, task, c, raw) for c in ("answer", *CHECKS)}
     y = np.array([r["correct"] for r in cells["answer"]["rows"]])
     n = len(y)
-    assert n == (40 if split == "test" else 10)
+    assert n == (test_n if split == "test" else 10)
     idx = np.vstack([np.arange(n), rng.integers(n, size=(B, n))])
     data = {"baseline": y[idx].mean(-1)}
     for check in CHECKS:
@@ -46,12 +46,12 @@ def task_stats(model, split, task, rng):
     return data, sum(v["seconds"] for v in cells.values())
 
 
-def summarize(model, split):
-    rng = np.random.default_rng(SEED + int(split == "tuning"))
+def summarize(model, split, raw=RAW, test_n=40, seed=SEED):
+    rng = np.random.default_rng(seed + int(split == "tuning"))
     tasks = {}
     seconds = 0
     for task in TASKS:
-        tasks[task], elapsed = task_stats(model, split, task, rng)
+        tasks[task], elapsed = task_stats(model, split, task, rng, raw, test_n)
         seconds += elapsed
     a, b = tasks.values()
     tasks["macro"] = {k: (a[k]+b[k])/2 for k in a}
@@ -70,19 +70,25 @@ def decisions(test, winner):
                 H3=g["mean"] >= .10-1e-12 and g["ci"][0] > 0)
 
 
-def main():
+def main(root=Path("results"), test_n=40, seed=SEED):
     results = {}
     for model in MODELS:
-        tuning = summarize(model, "tuning")
+        tuning = summarize(model, "tuning", root/"raw", test_n, seed)
         winner = max(CHECKS, key=lambda c: round(tuning["macro"][c+"_acc50"]["mean"], 12))
-        test = summarize(model, "test")
+        test = summarize(model, "test", root/"raw", test_n, seed)
         results[model] = dict(tuning=tuning, winner=winner, test=test,
                               supported=decisions(test["macro"], winner))
     joint = {h: all(r["supported"][h] for r in results.values()) for h in ("H1", "H2", "H3")}
-    Path("results/results.json").write_text(json.dumps(dict(
-        resamples=B, seed=SEED, models=results, supported=joint),
+    (root/"results.json").write_text(json.dumps(dict(
+        resamples=B, seed=seed, models=results, supported=joint),
         indent=2, allow_nan=False)+"\n")
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--v2", action="store_true")
+    if parser.parse_args().v2:
+        main(Path("results/v2"), 300, 203201)
+    else:
+        main()
