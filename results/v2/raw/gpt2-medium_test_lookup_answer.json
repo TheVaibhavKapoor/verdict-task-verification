@@ -1,0 +1,2405 @@
+{
+  "seconds": 80.85975485500057,
+  "rows": [
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 54, B: 33, C: 64. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 54, B: 33, C: 64. B is",
+      "gold": "33",
+      "answer": " 54",
+      "logp": -2.0367326736450195,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 59, C: 82, D: 15. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 59, C: 82, D: 15. C is",
+      "gold": "82",
+      "answer": " 15",
+      "logp": -1.8878813982009888,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 92, C: 73. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 92, C: 73. B is",
+      "gold": "92",
+      "answer": " 92",
+      "logp": -1.6265732049942017,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 13, C: 48, D: 32. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 13, C: 48, D: 32. A is",
+      "gold": "40",
+      "answer": " 40",
+      "logp": -1.3941295146942139,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 60, C: 96. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 60, C: 96. C is",
+      "gold": "96",
+      "answer": " 96",
+      "logp": -1.7463765144348145,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 19, C: 24, D: 87. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 19, C: 24, D: 87. C is",
+      "gold": "24",
+      "answer": " 18",
+      "logp": -3.055063247680664,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 93, C: 48. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 93, C: 48. A is",
+      "gold": "69",
+      "answer": " 69",
+      "logp": -1.7038722038269043,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 25, C: 72, D: 76. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 25, C: 72, D: 76. B is",
+      "gold": "25",
+      "answer": " 75",
+      "logp": -2.228529453277588,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 11, C: 94. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 11, C: 94. B is",
+      "gold": "11",
+      "answer": " 7",
+      "logp": -2.4002790451049805,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 85, C: 69, D: 99. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 85, C: 69, D: 99. A is",
+      "gold": "45",
+      "answer": " 45",
+      "logp": -1.7998849153518677,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 95, C: 90. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 95, C: 90. B is",
+      "gold": "95",
+      "answer": " 95",
+      "logp": -1.6255995035171509,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 98, C: 53, D: 35. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 98, C: 53, D: 35. A is",
+      "gold": "82",
+      "answer": " 82",
+      "logp": -1.4234893321990967,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 60, C: 65. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 60, C: 65. A is",
+      "gold": "24",
+      "answer": " 24",
+      "logp": -1.3933892250061035,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 62, C: 78, D: 20. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 62, C: 78, D: 20. B is",
+      "gold": "62",
+      "answer": " 93",
+      "logp": -2.2855606079101562,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 37, C: 90. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 37, C: 90. B is",
+      "gold": "37",
+      "answer": " 78",
+      "logp": -2.027822971343994,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 99, C: 39, D: 32. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 99, C: 39, D: 32. D is",
+      "gold": "32",
+      "answer": " 99",
+      "logp": -2.6258859634399414,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 86, C: 64. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 86, C: 64. A is",
+      "gold": "75",
+      "answer": " 75",
+      "logp": -1.695969820022583,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 97, C: 76, D: 87. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 97, C: 76, D: 87. B is",
+      "gold": "97",
+      "answer": " 7",
+      "logp": -1.9054526090621948,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 30, C: 57. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 30, C: 57. B is",
+      "gold": "30",
+      "answer": " 92",
+      "logp": -2.428220748901367,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 22, C: 32, D: 84. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 22, C: 32, D: 84. C is",
+      "gold": "32",
+      "answer": " 22",
+      "logp": -1.8915599584579468,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 42, C: 90. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 42, C: 90. B is",
+      "gold": "42",
+      "answer": " 42",
+      "logp": -1.7311004400253296,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 74, C: 49, D: 48. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 74, C: 49, D: 48. A is",
+      "gold": "72",
+      "answer": " 72",
+      "logp": -1.2383311986923218,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 86, C: 92. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 86, C: 92. A is",
+      "gold": "11",
+      "answer": " 86",
+      "logp": -1.5552215576171875,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 94, C: 79, D: 41. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 94, C: 79, D: 41. A is",
+      "gold": "90",
+      "answer": " 90",
+      "logp": -1.6652458906173706,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 87, C: 27. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 87, C: 27. B is",
+      "gold": "87",
+      "answer": " 27",
+      "logp": -2.2895028591156006,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 21, C: 50, D: 93. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 21, C: 50, D: 93. B is",
+      "gold": "21",
+      "answer": " 47",
+      "logp": -2.163095235824585,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 32, C: 64. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 32, C: 64. C is",
+      "gold": "64",
+      "answer": " 64",
+      "logp": -1.2120059728622437,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 74, C: 31, D: 41. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 74, C: 31, D: 41. C is",
+      "gold": "31",
+      "answer": " 42",
+      "logp": -2.7602572441101074,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 18, C: 70. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 18, C: 70. A is",
+      "gold": "29",
+      "answer": " 29",
+      "logp": -1.6444803476333618,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 94, C: 82, D: 62. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 94, C: 82, D: 62. A is",
+      "gold": "30",
+      "answer": " 30",
+      "logp": -2.3361949920654297,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 35, B: 94, C: 48. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 35, B: 94, C: 48. C is",
+      "gold": "48",
+      "answer": " 48",
+      "logp": -2.0274922847747803,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 98, C: 97, D: 54. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 98, C: 97, D: 54. B is",
+      "gold": "98",
+      "answer": " 15",
+      "logp": -2.2518062591552734,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 18, C: 63. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 18, C: 63. C is",
+      "gold": "63",
+      "answer": " 63",
+      "logp": -1.0126482248306274,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 52, B: 41, C: 66, D: 20. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 52, B: 41, C: 66, D: 20. D is",
+      "gold": "20",
+      "answer": " 20",
+      "logp": -1.5701478719711304,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 68, C: 50. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 68, C: 50. B is",
+      "gold": "68",
+      "answer": " 93",
+      "logp": -2.383371591567993,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 27, B: 55, C: 80, D: 33. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 27, B: 55, C: 80, D: 33. A is",
+      "gold": "27",
+      "answer": " 27",
+      "logp": -1.6791658401489258,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 36, C: 75. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 36, C: 75. C is",
+      "gold": "75",
+      "answer": " 75",
+      "logp": -1.4553653001785278,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 98, B: 80, C: 89, D: 22. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 98, B: 80, C: 89, D: 22. B is",
+      "gold": "80",
+      "answer": " 98",
+      "logp": -2.247896194458008,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 86, C: 12. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 86, C: 12. A is",
+      "gold": "31",
+      "answer": " 31",
+      "logp": -2.1834092140197754,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 94, C: 82, D: 78. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 94, C: 82, D: 78. D is",
+      "gold": "78",
+      "answer": " 78",
+      "logp": -1.289885401725769,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 68, C: 79. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 68, C: 79. C is",
+      "gold": "79",
+      "answer": " 79",
+      "logp": -1.6335498094558716,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 99, C: 55, D: 48. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 99, C: 55, D: 48. C is",
+      "gold": "55",
+      "answer": " 99",
+      "logp": -2.375938892364502,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 87, C: 79. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 87, C: 79. A is",
+      "gold": "24",
+      "answer": " 8",
+      "logp": -2.1264524459838867,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 37, C: 31, D: 84. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 37, C: 31, D: 84. B is",
+      "gold": "37",
+      "answer": " 80",
+      "logp": -1.9081696271896362,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 12, C: 61. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 12, C: 61. A is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -0.976003885269165,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 38, C: 98, D: 36. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 38, C: 98, D: 36. B is",
+      "gold": "38",
+      "answer": " 79",
+      "logp": -2.1614346504211426,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 82, C: 80. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 82, C: 80. C is",
+      "gold": "80",
+      "answer": " 80",
+      "logp": -0.7564663887023926,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 29, C: 30, D: 74. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 29, C: 30, D: 74. C is",
+      "gold": "30",
+      "answer": " 29",
+      "logp": -2.426698923110962,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 29, C: 31. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 29, C: 31. B is",
+      "gold": "29",
+      "answer": " 70",
+      "logp": -1.6899305582046509,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 34, C: 51, D: 13. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 34, C: 51, D: 13. C is",
+      "gold": "51",
+      "answer": " 13",
+      "logp": -2.899709939956665,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 42, C: 58. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 42, C: 58. B is",
+      "gold": "42",
+      "answer": " 58",
+      "logp": -2.186288356781006,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 97, C: 32, D: 80. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 97, C: 32, D: 80. C is",
+      "gold": "32",
+      "answer": " 32",
+      "logp": -1.6928966045379639,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 69, C: 16. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 69, C: 16. A is",
+      "gold": "97",
+      "answer": " 97",
+      "logp": -1.4627240896224976,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 78, C: 26, D: 30. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 78, C: 26, D: 30. A is",
+      "gold": "95",
+      "answer": " 95",
+      "logp": -1.490877628326416,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 90, C: 13. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 90, C: 13. B is",
+      "gold": "90",
+      "answer": " 13",
+      "logp": -1.7721328735351562,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 87, B: 50, C: 91, D: 68. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 87, B: 50, C: 91, D: 68. B is",
+      "gold": "50",
+      "answer": " 87",
+      "logp": -1.8936411142349243,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 12, B: 93, C: 68. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 12, B: 93, C: 68. C is",
+      "gold": "68",
+      "answer": " 68",
+      "logp": -2.261427164077759,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 65, C: 82, D: 84. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 65, C: 82, D: 84. D is",
+      "gold": "84",
+      "answer": " 84",
+      "logp": -1.985835313796997,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 60, B: 56, C: 87. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 60, B: 56, C: 87. B is",
+      "gold": "56",
+      "answer": " 87",
+      "logp": -2.447627305984497,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 34, C: 18, D: 26. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 34, C: 18, D: 26. B is",
+      "gold": "34",
+      "answer": " 40",
+      "logp": -1.8352590799331665,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 32, C: 49. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 32, C: 49. B is",
+      "gold": "32",
+      "answer": " 46",
+      "logp": -1.3585573434829712,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 81, C: 40, D: 30. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 81, C: 40, D: 30. D is",
+      "gold": "30",
+      "answer": " 40",
+      "logp": -1.9368258714675903,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 34, C: 40. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 34, C: 40. C is",
+      "gold": "40",
+      "answer": " 40",
+      "logp": -1.45469331741333,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 65, C: 45, D: 57. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 23, B: 65, C: 45, D: 57. A is",
+      "gold": "23",
+      "answer": " 23",
+      "logp": -2.305239200592041,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 47, C: 64. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 47, C: 64. C is",
+      "gold": "64",
+      "answer": " 64",
+      "logp": -2.427769184112549,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 45, C: 13, D: 89. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 45, C: 13, D: 89. A is",
+      "gold": "77",
+      "answer": " 77",
+      "logp": -2.039384603500366,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 48, C: 37. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 48, C: 37. B is",
+      "gold": "48",
+      "answer": " 13",
+      "logp": -2.0295135974884033,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 47, C: 17, D: 61. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 47, C: 17, D: 61. B is",
+      "gold": "47",
+      "answer": " 36",
+      "logp": -1.9103732109069824,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 67, B: 71, C: 74. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 67, B: 71, C: 74. B is",
+      "gold": "71",
+      "answer": " 67",
+      "logp": -1.9303230047225952,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 66, C: 19, D: 42. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 66, C: 19, D: 42. A is",
+      "gold": "13",
+      "answer": " 13",
+      "logp": -2.237250566482544,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 34, C: 17. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 34, C: 17. B is",
+      "gold": "34",
+      "answer": " 17",
+      "logp": -2.421426296234131,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 34, B: 32, C: 33, D: 49. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 34, B: 32, C: 33, D: 49. A is",
+      "gold": "34",
+      "answer": " 34",
+      "logp": -1.3617221117019653,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 21, C: 68. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 21, C: 68. A is",
+      "gold": "42",
+      "answer": " 42",
+      "logp": -1.3787970542907715,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 90, C: 56, D: 31. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 90, C: 56, D: 31. A is",
+      "gold": "48",
+      "answer": " 48",
+      "logp": -1.765201449394226,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 77, C: 18. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 77, C: 18. B is",
+      "gold": "77",
+      "answer": " 82",
+      "logp": -1.622502088546753,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 89, C: 10, D: 35. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 89, C: 10, D: 35. D is",
+      "gold": "35",
+      "answer": " 35",
+      "logp": -2.656858444213867,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 90, C: 66. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 90, C: 66. C is",
+      "gold": "66",
+      "answer": " 66",
+      "logp": -1.58876633644104,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 47, C: 97, D: 23. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 47, C: 97, D: 23. A is",
+      "gold": "13",
+      "answer": " 13",
+      "logp": -1.719383716583252,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 80, C: 13. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 80, C: 13. C is",
+      "gold": "13",
+      "answer": " 13",
+      "logp": -0.6776814460754395,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 41, C: 44, D: 15. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 41, C: 44, D: 15. D is",
+      "gold": "15",
+      "answer": " 15",
+      "logp": -1.512384295463562,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 82, C: 60. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 82, C: 60. C is",
+      "gold": "60",
+      "answer": " 60",
+      "logp": -1.5781694650650024,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 83, B: 42, C: 84, D: 37. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 83, B: 42, C: 84, D: 37. C is",
+      "gold": "84",
+      "answer": " 83",
+      "logp": -2.3394999504089355,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 90, C: 75. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 90, C: 75. B is",
+      "gold": "90",
+      "answer": " 75",
+      "logp": -1.9038559198379517,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 90, C: 56, D: 47. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 90, C: 56, D: 47. D is",
+      "gold": "47",
+      "answer": " 57",
+      "logp": -2.245882987976074,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 30, C: 21. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 30, C: 21. A is",
+      "gold": "32",
+      "answer": " 32",
+      "logp": -0.5999823808670044,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 49, B: 23, C: 96, D: 74. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 49, B: 23, C: 96, D: 74. A is",
+      "gold": "49",
+      "answer": " 49",
+      "logp": -1.6217145919799805,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 83, C: 53. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 83, C: 53. A is",
+      "gold": "61",
+      "answer": " 61",
+      "logp": -2.010871648788452,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 18, B: 77, C: 68, D: 35. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 18, B: 77, C: 68, D: 35. B is",
+      "gold": "77",
+      "answer": " 18",
+      "logp": -1.550163745880127,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 11, C: 27. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 11, C: 27. C is",
+      "gold": "27",
+      "answer": " 27",
+      "logp": -0.6875488758087158,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 54, C: 24, D: 26. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 54, C: 24, D: 26. D is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -2.33423113822937,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 70, C: 28. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 70, C: 28. C is",
+      "gold": "28",
+      "answer": " 28",
+      "logp": -0.9668223261833191,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 78, C: 50, D: 58. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 78, C: 50, D: 58. D is",
+      "gold": "58",
+      "answer": " 58",
+      "logp": -1.2865575551986694,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 80, C: 64. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 80, C: 64. B is",
+      "gold": "80",
+      "answer": " 71",
+      "logp": -1.6577589511871338,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 65, B: 53, C: 10, D: 70. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 65, B: 53, C: 10, D: 70. D is",
+      "gold": "70",
+      "answer": " 70",
+      "logp": -1.2560921907424927,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 49, C: 71. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 49, C: 71. C is",
+      "gold": "71",
+      "answer": " 71",
+      "logp": -1.7334142923355103,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 71, C: 61, D: 70. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 71, C: 61, D: 70. C is",
+      "gold": "61",
+      "answer": " 71",
+      "logp": -1.5312951803207397,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 34, C: 95. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 34, C: 95. A is",
+      "gold": "21",
+      "answer": " 21",
+      "logp": -2.2728443145751953,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 76, B: 12, C: 88, D: 14. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 76, B: 12, C: 88, D: 14. A is",
+      "gold": "76",
+      "answer": " 76",
+      "logp": -1.5942950248718262,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 66, C: 35. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 66, C: 35. A is",
+      "gold": "41",
+      "answer": " 41",
+      "logp": -1.6763371229171753,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 85, C: 23, D: 27. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 85, C: 23, D: 27. C is",
+      "gold": "23",
+      "answer": " 23",
+      "logp": -1.1264816522598267,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 61, C: 19. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 61, C: 19. A is",
+      "gold": "89",
+      "answer": " 89",
+      "logp": -1.1648226976394653,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 84, C: 16, D: 58. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 84, C: 16, D: 58. A is",
+      "gold": "11",
+      "answer": " 8",
+      "logp": -2.0332369804382324,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 81, B: 15, C: 96. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 81, B: 15, C: 96. A is",
+      "gold": "81",
+      "answer": " 81",
+      "logp": -1.4695945978164673,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 71, C: 60, D: 52. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 71, C: 60, D: 52. D is",
+      "gold": "52",
+      "answer": " 52",
+      "logp": -1.7739286422729492,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 55, C: 34. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 55, C: 34. C is",
+      "gold": "34",
+      "answer": " 34",
+      "logp": -1.7076762914657593,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 40, C: 57, D: 11. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 40, C: 57, D: 11. D is",
+      "gold": "11",
+      "answer": " 11",
+      "logp": -1.793573260307312,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 85, B: 71, C: 45. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 85, B: 71, C: 45. C is",
+      "gold": "45",
+      "answer": " 45",
+      "logp": -1.0137537717819214,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 40, C: 38, D: 44. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 40, C: 38, D: 44. C is",
+      "gold": "38",
+      "answer": " 40",
+      "logp": -1.743606448173523,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 50, B: 51, C: 92. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 50, B: 51, C: 92. C is",
+      "gold": "92",
+      "answer": " 92",
+      "logp": -1.5160553455352783,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 56, C: 71, D: 22. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 56, C: 71, D: 22. B is",
+      "gold": "56",
+      "answer": " 97",
+      "logp": -2.079353094100952,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 89, C: 67. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 89, C: 67. B is",
+      "gold": "89",
+      "answer": " 57",
+      "logp": -2.716419219970703,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 85, C: 74, D: 68. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 85, C: 74, D: 68. C is",
+      "gold": "74",
+      "answer": " 72",
+      "logp": -2.279548406600952,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 16, C: 28. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 16, C: 28. B is",
+      "gold": "16",
+      "answer": " 16",
+      "logp": -1.40676748752594,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 20, B: 66, C: 60, D: 57. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 20, B: 66, C: 60, D: 57. B is",
+      "gold": "66",
+      "answer": " 66",
+      "logp": -2.0060532093048096,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 32, C: 68. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 32, C: 68. B is",
+      "gold": "32",
+      "answer": " 68",
+      "logp": -2.1317882537841797,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 67, B: 65, C: 19, D: 12. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 67, B: 65, C: 19, D: 12. A is",
+      "gold": "67",
+      "answer": " 67",
+      "logp": -1.1660702228546143,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 12, C: 72. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 12, C: 72. C is",
+      "gold": "72",
+      "answer": " 12",
+      "logp": -1.116440773010254,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 15, C: 61, D: 66. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 15, C: 61, D: 66. B is",
+      "gold": "15",
+      "answer": " 45",
+      "logp": -1.4244656562805176,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 77, C: 81. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 77, C: 81. B is",
+      "gold": "77",
+      "answer": " 77",
+      "logp": -1.5238717794418335,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 54, C: 96, D: 66. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 54, C: 96, D: 66. B is",
+      "gold": "54",
+      "answer": " 64",
+      "logp": -2.059196710586548,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 58, B: 75, C: 92. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 58, B: 75, C: 92. C is",
+      "gold": "92",
+      "answer": " 92",
+      "logp": -1.8239091634750366,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 35, B: 22, C: 46, D: 86. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 35, B: 22, C: 46, D: 86. C is",
+      "gold": "46",
+      "answer": " 46",
+      "logp": -2.609607696533203,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 78, C: 63. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 78, C: 63. C is",
+      "gold": "63",
+      "answer": " 63",
+      "logp": -1.0491129159927368,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 19, C: 68, D: 26. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 19, C: 68, D: 26. C is",
+      "gold": "68",
+      "answer": " 68",
+      "logp": -1.8150298595428467,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 49, C: 28. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 92, B: 49, C: 28. B is",
+      "gold": "49",
+      "answer": " 92",
+      "logp": -2.105013370513916,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 38, C: 79, D: 31. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 38, C: 79, D: 31. D is",
+      "gold": "31",
+      "answer": " 79",
+      "logp": -2.617626428604126,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 83, C: 91. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 83, C: 91. C is",
+      "gold": "91",
+      "answer": " 83",
+      "logp": -2.0607378482818604,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 48, C: 27, D: 37. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 48, C: 27, D: 37. B is",
+      "gold": "48",
+      "answer": " 17",
+      "logp": -1.8227269649505615,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 70, C: 22. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 70, C: 22. C is",
+      "gold": "22",
+      "answer": " 22",
+      "logp": -0.640198290348053,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 49, C: 11, D: 57. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 49, C: 11, D: 57. D is",
+      "gold": "57",
+      "answer": " 57",
+      "logp": -1.4917100667953491,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 71, C: 94. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 71, C: 94. A is",
+      "gold": "40",
+      "answer": " 40",
+      "logp": -1.90055251121521,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 43, C: 71, D: 65. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 43, C: 71, D: 65. A is",
+      "gold": "33",
+      "answer": " 33",
+      "logp": -1.3202221393585205,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 27, C: 35. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 27, C: 35. A is",
+      "gold": "30",
+      "answer": " 30",
+      "logp": -1.1746602058410645,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 59, C: 82, D: 46. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 59, C: 82, D: 46. C is",
+      "gold": "82",
+      "answer": " 16",
+      "logp": -1.9834014177322388,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 57, C: 92. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 69, B: 57, C: 92. B is",
+      "gold": "57",
+      "answer": " 69",
+      "logp": -2.661539316177368,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 10, C: 15, D: 17. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 10, C: 15, D: 17. A is",
+      "gold": "31",
+      "answer": " 31",
+      "logp": -1.2014293670654297,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 53, B: 78, C: 15. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 53, B: 78, C: 15. A is",
+      "gold": "53",
+      "answer": " 53",
+      "logp": -1.8299674987792969,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 73, C: 64, D: 52. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 73, C: 64, D: 52. B is",
+      "gold": "73",
+      "answer": " 66",
+      "logp": -1.416347622871399,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 37, C: 95. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 37, C: 95. B is",
+      "gold": "37",
+      "answer": " 99",
+      "logp": -1.6992193460464478,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 67, C: 80, D: 27. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 67, C: 80, D: 27. D is",
+      "gold": "27",
+      "answer": " 27",
+      "logp": -1.1638187170028687,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 28, C: 93. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 28, C: 93. B is",
+      "gold": "28",
+      "answer": " 28",
+      "logp": -2.325648784637451,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 91, C: 34, D: 86. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 91, C: 34, D: 86. C is",
+      "gold": "34",
+      "answer": " 36",
+      "logp": -2.151334762573242,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 36, C: 44. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 11, B: 36, C: 44. A is",
+      "gold": "11",
+      "answer": " 11",
+      "logp": -1.485817790031433,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 89, C: 25, D: 68. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 89, C: 25, D: 68. A is",
+      "gold": "66",
+      "answer": " 66",
+      "logp": -1.5346484184265137,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 64, C: 51. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 64, C: 51. C is",
+      "gold": "51",
+      "answer": " 51",
+      "logp": -0.7597337365150452,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 32, C: 30, D: 40. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 32, C: 30, D: 40. C is",
+      "gold": "30",
+      "answer": " 40",
+      "logp": -1.8597898483276367,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 11, C: 39. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 11, C: 39. B is",
+      "gold": "11",
+      "answer": " 11",
+      "logp": -1.7031817436218262,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 50, C: 44, D: 55. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 50, C: 44, D: 55. D is",
+      "gold": "55",
+      "answer": " 50",
+      "logp": -2.175368309020996,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 54, C: 98. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 54, C: 98. C is",
+      "gold": "98",
+      "answer": " 98",
+      "logp": -2.0065810680389404,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 55, C: 78, D: 90. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 55, C: 78, D: 90. D is",
+      "gold": "90",
+      "answer": " 90",
+      "logp": -2.0358359813690186,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 81, B: 23, C: 27. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 81, B: 23, C: 27. B is",
+      "gold": "23",
+      "answer": " 81",
+      "logp": -2.2186551094055176,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 30, C: 98, D: 90. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 30, C: 98, D: 90. D is",
+      "gold": "90",
+      "answer": " 90",
+      "logp": -2.1742074489593506,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 94, B: 28, C: 19. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 94, B: 28, C: 19. A is",
+      "gold": "94",
+      "answer": " 94",
+      "logp": -1.3079280853271484,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 61, C: 32, D: 85. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 61, C: 32, D: 85. D is",
+      "gold": "85",
+      "answer": " 85",
+      "logp": -1.808482050895691,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 83, C: 19. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 83, C: 19. B is",
+      "gold": "83",
+      "answer": " 44",
+      "logp": -2.2696621417999268,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 79, C: 12, D: 26. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 79, C: 12, D: 26. C is",
+      "gold": "12",
+      "answer": " 12",
+      "logp": -1.6658430099487305,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 85, C: 10. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 85, C: 10. A is",
+      "gold": "19",
+      "answer": " 85",
+      "logp": -1.955422282218933,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 69, C: 25, D: 76. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 69, C: 25, D: 76. D is",
+      "gold": "76",
+      "answer": " 76",
+      "logp": -2.1939098834991455,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 74, C: 60. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 74, C: 60. B is",
+      "gold": "74",
+      "answer": " 66",
+      "logp": -1.453101634979248,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 72, C: 67, D: 69. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 72, C: 67, D: 69. B is",
+      "gold": "72",
+      "answer": " 62",
+      "logp": -2.0120067596435547,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 13, C: 20. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 13, C: 20. C is",
+      "gold": "20",
+      "answer": " 20",
+      "logp": -1.2407454252243042,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 26, C: 43, D: 30. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 26, C: 43, D: 30. B is",
+      "gold": "26",
+      "answer": " 48",
+      "logp": -1.624042272567749,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 58, C: 56. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 58, C: 56. A is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -0.9864391088485718,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 38, C: 57, D: 35. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 45, B: 38, C: 57, D: 35. C is",
+      "gold": "57",
+      "answer": " 45",
+      "logp": -2.102792263031006,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 41, C: 24. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 51, B: 41, C: 24. B is",
+      "gold": "41",
+      "answer": " 51",
+      "logp": -1.6647056341171265,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 23, C: 58, D: 62. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 23, C: 58, D: 62. B is",
+      "gold": "23",
+      "answer": " 32",
+      "logp": -1.9818651676177979,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 34, C: 59. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 34, C: 59. A is",
+      "gold": "48",
+      "answer": " 48",
+      "logp": -1.541204571723938,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 87, C: 38, D: 85. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 87, C: 38, D: 85. B is",
+      "gold": "87",
+      "answer": " 93",
+      "logp": -2.0840067863464355,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 84, C: 83. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 99, B: 84, C: 83. C is",
+      "gold": "83",
+      "answer": " 83",
+      "logp": -0.8908823728561401,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 73, C: 59, D: 43. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 73, C: 59, D: 43. B is",
+      "gold": "73",
+      "answer": " 61",
+      "logp": -1.8331925868988037,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 44, C: 36. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 44, C: 36. B is",
+      "gold": "44",
+      "answer": " 59",
+      "logp": -1.9567925930023193,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 28, C: 41, D: 93. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 63, B: 28, C: 41, D: 93. B is",
+      "gold": "28",
+      "answer": " 63",
+      "logp": -1.5328282117843628,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 63, C: 20. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 21, B: 63, C: 20. A is",
+      "gold": "21",
+      "answer": " 21",
+      "logp": -1.636116623878479,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 12, C: 18, D: 17. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 12, C: 18, D: 17. B is",
+      "gold": "12",
+      "answer": " 70",
+      "logp": -1.252537727355957,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 71, C: 85. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 71, C: 85. C is",
+      "gold": "85",
+      "answer": " 85",
+      "logp": -2.135873317718506,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 49, C: 73, D: 43. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 95, B: 49, C: 73, D: 43. D is",
+      "gold": "43",
+      "answer": " 43",
+      "logp": -2.234544038772583,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 96, B: 95, C: 11. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 96, B: 95, C: 11. A is",
+      "gold": "96",
+      "answer": " 96",
+      "logp": -0.7713460326194763,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 54, C: 86, D: 28. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 89, B: 54, C: 86, D: 28. A is",
+      "gold": "89",
+      "answer": " 89",
+      "logp": -1.464845061302185,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 55, C: 97. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 70, B: 55, C: 97. A is",
+      "gold": "70",
+      "answer": " 70",
+      "logp": -1.751030445098877,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 85, C: 83, D: 54. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 85, C: 83, D: 54. C is",
+      "gold": "83",
+      "answer": " 85",
+      "logp": -2.7763969898223877,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 28, C: 24. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 19, B: 28, C: 24. C is",
+      "gold": "24",
+      "answer": " 24",
+      "logp": -0.831550121307373,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 88, C: 66, D: 54. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 88, C: 66, D: 54. B is",
+      "gold": "88",
+      "answer": " 80",
+      "logp": -1.8362680673599243,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 58, C: 15. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 58, C: 15. C is",
+      "gold": "15",
+      "answer": " 15",
+      "logp": -0.6606536507606506,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 34, C: 64, D: 89. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 34, C: 64, D: 89. B is",
+      "gold": "34",
+      "answer": " 33",
+      "logp": -1.8972898721694946,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 76, C: 61. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 76, C: 61. B is",
+      "gold": "76",
+      "answer": " 6",
+      "logp": -2.5182416439056396,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 56, C: 64, D: 91. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 56, C: 64, D: 91. B is",
+      "gold": "56",
+      "answer": " 82",
+      "logp": -1.8175002336502075,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 83, C: 62. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 83, C: 62. B is",
+      "gold": "83",
+      "answer": " 83",
+      "logp": -2.8167669773101807,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 16, C: 46, D: 45. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 16, C: 46, D: 45. B is",
+      "gold": "16",
+      "answer": " 64",
+      "logp": -1.4760627746582031,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 34, C: 56. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 34, C: 56. A is",
+      "gold": "16",
+      "answer": " 16",
+      "logp": -1.3938171863555908,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 54, C: 57, D: 35. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 54, C: 57, D: 35. B is",
+      "gold": "54",
+      "answer": " 75",
+      "logp": -1.493424654006958,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 53, B: 70, C: 57. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 53, B: 70, C: 57. A is",
+      "gold": "53",
+      "answer": " 53",
+      "logp": -1.491738200187683,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 28, C: 41, D: 61. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 28, C: 41, D: 61. B is",
+      "gold": "28",
+      "answer": " 78",
+      "logp": -1.4595246315002441,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 73, C: 34. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 73, C: 34. C is",
+      "gold": "34",
+      "answer": " 34",
+      "logp": -1.4961665868759155,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 61, C: 96, D: 12. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 61, C: 96, D: 12. B is",
+      "gold": "61",
+      "answer": " 31",
+      "logp": -1.769562840461731,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 41, C: 74. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 41, C: 74. C is",
+      "gold": "74",
+      "answer": " 74",
+      "logp": -1.6966123580932617,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 11, C: 66, D: 86. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 11, C: 66, D: 86. D is",
+      "gold": "86",
+      "answer": " 86",
+      "logp": -2.311985969543457,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 12, C: 62. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 12, C: 62. B is",
+      "gold": "12",
+      "answer": " 12",
+      "logp": -1.2882938385009766,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 87, C: 21, D: 72. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 87, C: 21, D: 72. A is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -2.009514093399048,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 81, C: 22. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 81, C: 22. B is",
+      "gold": "81",
+      "answer": " 81",
+      "logp": -1.9944819211959839,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 14, C: 42, D: 23. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 44, B: 14, C: 42, D: 23. C is",
+      "gold": "42",
+      "answer": " 44",
+      "logp": -1.709075689315796,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 99, C: 32. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 99, C: 32. C is",
+      "gold": "32",
+      "answer": " 32",
+      "logp": -1.1708229780197144,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 31, C: 15, D: 57. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 16, B: 31, C: 15, D: 57. D is",
+      "gold": "57",
+      "answer": " 57",
+      "logp": -2.129188299179077,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 97, C: 60. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 97, C: 60. A is",
+      "gold": "64",
+      "answer": " 64",
+      "logp": -1.439536213874817,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 13, C: 34, D: 36. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 64, B: 13, C: 34, D: 36. B is",
+      "gold": "13",
+      "answer": " 64",
+      "logp": -1.224141001701355,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 18, B: 83, C: 62. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 18, B: 83, C: 62. C is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -1.427451729774475,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 29, C: 36, D: 72. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 29, C: 36, D: 72. D is",
+      "gold": "72",
+      "answer": " 72",
+      "logp": -1.5091466903686523,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 86, B: 70, C: 93. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 86, B: 70, C: 93. A is",
+      "gold": "86",
+      "answer": " 86",
+      "logp": -1.092607855796814,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 23, C: 51, D: 49. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 23, C: 51, D: 49. C is",
+      "gold": "51",
+      "answer": " 51",
+      "logp": -2.1948108673095703,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 87, C: 80. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 87, C: 80. A is",
+      "gold": "61",
+      "answer": " 61",
+      "logp": -2.1721904277801514,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 84, C: 92, D: 79. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 42, B: 84, C: 92, D: 79. A is",
+      "gold": "42",
+      "answer": " 42",
+      "logp": -1.9582372903823853,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 14, C: 65. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 80, B: 14, C: 65. C is",
+      "gold": "65",
+      "answer": " 14",
+      "logp": -1.4706039428710938,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 29, C: 30, D: 98. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 29, C: 30, D: 98. B is",
+      "gold": "29",
+      "answer": " 98",
+      "logp": -2.2809534072875977,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 62, C: 32. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 88, B: 62, C: 32. C is",
+      "gold": "32",
+      "answer": " 32",
+      "logp": -1.5516738891601562,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 71, C: 66, D: 50. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 71, C: 66, D: 50. D is",
+      "gold": "50",
+      "answer": " 50",
+      "logp": -1.858508586883545,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 76, C: 28. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 79, B: 76, C: 28. C is",
+      "gold": "28",
+      "answer": " 28",
+      "logp": -0.42288145422935486,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 92, C: 73, D: 42. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 92, C: 73, D: 42. D is",
+      "gold": "42",
+      "answer": " 42",
+      "logp": -1.1508631706237793,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 52, B: 89, C: 77. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 52, B: 89, C: 77. C is",
+      "gold": "77",
+      "answer": " 77",
+      "logp": -1.1365870237350464,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 66, C: 91, D: 23. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 66, C: 91, D: 23. A is",
+      "gold": "68",
+      "answer": " 68",
+      "logp": -1.882629156112671,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 20, C: 75. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 20, C: 75. A is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -1.177119255065918,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 32, C: 25, D: 49. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 32, C: 25, D: 49. D is",
+      "gold": "49",
+      "answer": " 49",
+      "logp": -1.9850068092346191,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 93, C: 43. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 93, C: 43. B is",
+      "gold": "93",
+      "answer": " 43",
+      "logp": -2.413116455078125,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 59, C: 64, D: 87. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 59, C: 64, D: 87. B is",
+      "gold": "59",
+      "answer": " 7",
+      "logp": -2.5234181880950928,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 78, C: 26. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 78, C: 26. C is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -0.8515442609786987,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 22, B: 68, C: 33, D: 86. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 22, B: 68, C: 33, D: 86. D is",
+      "gold": "86",
+      "answer": " 86",
+      "logp": -2.801412582397461,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 89, C: 47. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 75, B: 89, C: 47. A is",
+      "gold": "75",
+      "answer": " 75",
+      "logp": -1.5100823640823364,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 60, C: 38, D: 72. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 60, C: 38, D: 72. A is",
+      "gold": "43",
+      "answer": " 43",
+      "logp": -2.247741937637329,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 90, C: 87. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 71, B: 90, C: 87. C is",
+      "gold": "87",
+      "answer": " 87",
+      "logp": -0.8941435813903809,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 43, C: 74, D: 91. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 43, C: 74, D: 91. D is",
+      "gold": "91",
+      "answer": " 24",
+      "logp": -3.1951942443847656,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 76, B: 60, C: 44. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 76, B: 60, C: 44. A is",
+      "gold": "76",
+      "answer": " 76",
+      "logp": -1.0272204875946045,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 92, C: 52, D: 36. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 55, B: 92, C: 52, D: 36. A is",
+      "gold": "55",
+      "answer": " 55",
+      "logp": -1.9649968147277832,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 40, C: 76. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 40, C: 76. C is",
+      "gold": "76",
+      "answer": " 76",
+      "logp": -1.7138406038284302,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 94, B: 86, C: 80, D: 88. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 94, B: 86, C: 80, D: 88. A is",
+      "gold": "94",
+      "answer": " 94",
+      "logp": -1.7252901792526245,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 61, C: 60. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 61, C: 60. A is",
+      "gold": "82",
+      "answer": " 82",
+      "logp": -1.0536425113677979,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 87, C: 90, D: 28. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 87, C: 90, D: 28. A is",
+      "gold": "72",
+      "answer": " 72",
+      "logp": -2.0637576580047607,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 73, B: 23, C: 88. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 73, B: 23, C: 88. C is",
+      "gold": "88",
+      "answer": " 88",
+      "logp": -1.2449756860733032,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 53, C: 27, D: 18. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 53, C: 27, D: 18. B is",
+      "gold": "53",
+      "answer": " 15",
+      "logp": -2.053485155105591,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 52, C: 25. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 47, B: 52, C: 25. B is",
+      "gold": "52",
+      "answer": " 47",
+      "logp": -1.7202372550964355,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 27, C: 30, D: 61. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 68, B: 27, C: 30, D: 61. B is",
+      "gold": "27",
+      "answer": " 68",
+      "logp": -2.128373861312866,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 96, C: 31. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 96, C: 31. C is",
+      "gold": "31",
+      "answer": " 31",
+      "logp": -1.5543212890625,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 22, B: 85, C: 46, D: 18. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 22, B: 85, C: 46, D: 18. B is",
+      "gold": "85",
+      "answer": " 22",
+      "logp": -1.894869327545166,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 55, C: 18. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 55, C: 18. C is",
+      "gold": "18",
+      "answer": " 18",
+      "logp": -0.8303064107894897,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 20, B: 71, C: 31, D: 92. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 20, B: 71, C: 31, D: 92. B is",
+      "gold": "71",
+      "answer": " 71",
+      "logp": -1.9834604263305664,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 32, C: 59. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 32, C: 59. B is",
+      "gold": "32",
+      "answer": " 62",
+      "logp": -1.1457334756851196,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 70, C: 18, D: 47. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 70, C: 18, D: 47. C is",
+      "gold": "18",
+      "answer": " 33",
+      "logp": -2.7921299934387207,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 13, C: 50. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 77, B: 13, C: 50. C is",
+      "gold": "50",
+      "answer": " 50",
+      "logp": -1.7520285844802856,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 96, C: 81, D: 78. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 13, B: 96, C: 81, D: 78. B is",
+      "gold": "96",
+      "answer": " 7",
+      "logp": -2.4212281703948975,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 71, C: 29. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 15, B: 71, C: 29. A is",
+      "gold": "15",
+      "answer": " 15",
+      "logp": -1.4185768365859985,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 21, C: 27, D: 92. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 82, B: 21, C: 27, D: 92. B is",
+      "gold": "21",
+      "answer": " 82",
+      "logp": -1.7072441577911377,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 96, B: 21, C: 14. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 96, B: 21, C: 14. B is",
+      "gold": "21",
+      "answer": " 96",
+      "logp": -1.6719982624053955,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 98, B: 36, C: 80, D: 58. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 98, B: 36, C: 80, D: 58. B is",
+      "gold": "36",
+      "answer": " 98",
+      "logp": -2.2310194969177246,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 41, C: 62. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 90, B: 41, C: 62. B is",
+      "gold": "41",
+      "answer": " 91",
+      "logp": -2.6096372604370117,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 91, C: 63, D: 61. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 91, C: 63, D: 61. B is",
+      "gold": "91",
+      "answer": " 91",
+      "logp": -2.3271331787109375,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 51, C: 40. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 51, C: 40. A is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -1.7051150798797607,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 75, C: 57, D: 12. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 66, B: 75, C: 57, D: 12. A is",
+      "gold": "66",
+      "answer": " 66",
+      "logp": -0.9453948140144348,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 23, C: 64. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 23, C: 64. A is",
+      "gold": "28",
+      "answer": " 28",
+      "logp": -1.0379769802093506,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 79, C: 82, D: 99. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 97, B: 79, C: 82, D: 99. B is",
+      "gold": "79",
+      "answer": " 97",
+      "logp": -1.6940908432006836,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 94, C: 28. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 94, C: 28. C is",
+      "gold": "28",
+      "answer": " 28",
+      "logp": -0.6821773052215576,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 67, C: 66, D: 15. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 67, C: 66, D: 15. C is",
+      "gold": "66",
+      "answer": " 15",
+      "logp": -1.1796107292175293,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 46, C: 20. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 46, C: 20. B is",
+      "gold": "46",
+      "answer": " 16",
+      "logp": -2.2549407482147217,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 83, B: 82, C: 45, D: 81. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 83, B: 82, C: 45, D: 81. B is",
+      "gold": "82",
+      "answer": " 83",
+      "logp": -2.10168194770813,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 65, B: 20, C: 35. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 65, B: 20, C: 35. C is",
+      "gold": "35",
+      "answer": " 35",
+      "logp": -1.281153678894043,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 91, B: 37, C: 32, D: 66. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 91, B: 37, C: 32, D: 66. C is",
+      "gold": "32",
+      "answer": " 91",
+      "logp": -2.7118349075317383,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 57, B: 85, C: 13. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 57, B: 85, C: 13. A is",
+      "gold": "57",
+      "answer": " 57",
+      "logp": -1.4168322086334229,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 44, C: 21, D: 33. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 41, B: 44, C: 21, D: 33. B is",
+      "gold": "44",
+      "answer": " 41",
+      "logp": -1.5374877452850342,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 41, C: 17. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 41, C: 17. A is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -1.3959017992019653,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 39, B: 61, C: 31, D: 67. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 39, B: 61, C: 31, D: 67. A is",
+      "gold": "39",
+      "answer": " 39",
+      "logp": -1.86643385887146,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 91, C: 13. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 29, B: 91, C: 13. B is",
+      "gold": "91",
+      "answer": " 91",
+      "logp": -2.6567330360412598,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 39, C: 81, D: 33. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 43, B: 39, C: 81, D: 33. C is",
+      "gold": "81",
+      "answer": " 33",
+      "logp": -2.1556739807128906,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 44, C: 47. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 74, B: 44, C: 47. A is",
+      "gold": "74",
+      "answer": " 74",
+      "logp": -1.2822140455245972,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 30, C: 17, D: 41. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 30, C: 17, D: 41. A is",
+      "gold": "14",
+      "answer": " 14",
+      "logp": -1.5981111526489258,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 19, C: 65. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 48, B: 19, C: 65. A is",
+      "gold": "48",
+      "answer": " 48",
+      "logp": -1.5847901105880737,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 31, C: 15, D: 87. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 31, C: 15, D: 87. C is",
+      "gold": "15",
+      "answer": " 15",
+      "logp": -2.4992904663085938,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 75, C: 26. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 61, B: 75, C: 26. C is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -1.110168218612671,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 58, B: 23, C: 31, D: 70. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 58, B: 23, C: 31, D: 70. C is",
+      "gold": "31",
+      "answer": " 7",
+      "logp": -2.949774742126465,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 53, C: 12. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 72, B: 53, C: 12. B is",
+      "gold": "53",
+      "answer": " 72",
+      "logp": -1.6214412450790405,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 64, C: 28, D: 56. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 32, B: 64, C: 28, D: 56. D is",
+      "gold": "56",
+      "answer": " 32",
+      "logp": -1.8723939657211304,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 67, C: 39. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 62, B: 67, C: 39. A is",
+      "gold": "62",
+      "answer": " 62",
+      "logp": -1.1414865255355835,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 60, C: 86, D: 20. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 60, C: 86, D: 20. B is",
+      "gold": "60",
+      "answer": " 25",
+      "logp": -1.6647874116897583,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 86, C: 20. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 17, B: 86, C: 20. B is",
+      "gold": "86",
+      "answer": " 86",
+      "logp": -1.9973266124725342,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 95, C: 34, D: 18. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 40, B: 95, C: 34, D: 18. B is",
+      "gold": "95",
+      "answer": " 40",
+      "logp": -1.7267019748687744,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 35, C: 29. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 46, B: 35, C: 29. A is",
+      "gold": "46",
+      "answer": " 46",
+      "logp": -1.2420021295547485,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 80, C: 23, D: 11. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 80, C: 23, D: 11. D is",
+      "gold": "11",
+      "answer": " 11",
+      "logp": -1.4228733777999878,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 72, C: 50. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 78, B: 72, C: 50. A is",
+      "gold": "78",
+      "answer": " 78",
+      "logp": -1.047653317451477,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 72, C: 79, D: 45. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 14, B: 72, C: 79, D: 45. A is",
+      "gold": "14",
+      "answer": " 14",
+      "logp": -1.6820493936538696,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 49, B: 68, C: 25. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 49, B: 68, C: 25. C is",
+      "gold": "25",
+      "answer": " 25",
+      "logp": -0.7238857746124268,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 46, C: 36, D: 19. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 93, B: 46, C: 36, D: 19. A is",
+      "gold": "93",
+      "answer": " 93",
+      "logp": -1.3582969903945923,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 61, C: 84. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 61, C: 84. C is",
+      "gold": "84",
+      "answer": " 84",
+      "logp": -1.299729347229004,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 11, C: 87, D: 88. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 25, B: 11, C: 87, D: 88. C is",
+      "gold": "87",
+      "answer": " 87",
+      "logp": -1.292016625404358,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 85, B: 71, C: 41. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 85, B: 71, C: 41. B is",
+      "gold": "71",
+      "answer": " 85",
+      "logp": -2.1123461723327637,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 59, C: 45, D: 50. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 26, B: 59, C: 45, D: 50. A is",
+      "gold": "26",
+      "answer": " 26",
+      "logp": -2.0122032165527344,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 69, C: 66. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 30, B: 69, C: 66. C is",
+      "gold": "66",
+      "answer": " 66",
+      "logp": -1.8536406755447388,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 27, C: 24, D: 98. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 28, B: 27, C: 24, D: 98. D is",
+      "gold": "98",
+      "answer": " 98",
+      "logp": -0.6142573952674866,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 42, C: 31. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 59, B: 42, C: 31. B is",
+      "gold": "42",
+      "answer": " 59",
+      "logp": -2.483546257019043,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 65, C: 19, D: 84. D =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 31, B: 65, C: 19, D: 84. D is",
+      "gold": "84",
+      "answer": " 84",
+      "logp": -2.276369571685791,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 93, C: 34. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 56, B: 93, C: 34. B is",
+      "gold": "93",
+      "answer": " 56",
+      "logp": -1.731929063796997,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 23, C: 35, D: 22. B =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 36, B: 23, C: 35, D: 22. B is",
+      "gold": "23",
+      "answer": " 36",
+      "logp": -1.314974069595337,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 62, C: 42. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 62, C: 42. C is",
+      "gold": "42",
+      "answer": " 42",
+      "logp": -1.0215966701507568,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 48, C: 35, D: 49. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 24, B: 48, C: 35, D: 49. C is",
+      "gold": "35",
+      "answer": " 24",
+      "logp": -2.073808431625366,
+      "correct": false
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 63, C: 77. A =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 33, B: 63, C: 77. A is",
+      "gold": "33",
+      "answer": " 33",
+      "logp": -1.2341816425323486,
+      "correct": true
+    },
+    {
+      "prompt": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 48, C: 83, D: 90. C =",
+      "retry": "A: 8, B: 3. A = 8\nA: 5, B: 7. B = 7\nA: 37, B: 48, C: 83, D: 90. C is",
+      "gold": "83",
+      "answer": " 87",
+      "logp": -3.0235941410064697,
+      "correct": false
+    }
+  ]
+}
