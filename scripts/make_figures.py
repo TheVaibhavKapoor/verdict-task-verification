@@ -73,4 +73,6 @@ for name, model in zip(names, models.values()):
 # From the repository root, rebuild the two-run report when both archives exist.
 if Path("results/exploratory_comparison.json").exists():
     from scripts.comparison import render
-    render()
+    with plt.rc_context():
+        plt.rcdefaults()
+        render()
