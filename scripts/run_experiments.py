@@ -28,14 +28,16 @@ def compute(model, cell, rows):
             for (a, _), r in zip(predictions, rows)]
 
 
-def run(name, split, model=None):
+def run(name, split, model=None, *, raw=RAW, source=None):
     n = {"test": 40, "tuning": 10, "pilot": 5}[split]
-    RAW.mkdir(exist_ok=True, parents=True)
+    if source is not None:
+        n = len(source["addition"][split])
+    raw.mkdir(exist_ok=True, parents=True)
     for task in TASKS:
-        rows = items(task, split, n, LEVELS[task])
+        rows = items(task, split, n, LEVELS[task]) if source is None else source[task][split]
         for cell in ("answer", *CHECKS):
             key = f"{name}_{split}_{task}_{cell}"
-            path = RAW / (key + ".json")
+            path = raw / (key + ".json")
             if split != "pilot" and path.exists():
                 if cell == "answer":
                     rows = json.loads(path.read_text())["rows"]
