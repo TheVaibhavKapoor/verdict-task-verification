@@ -46,3 +46,24 @@ def test_invalid_inputs():
     for score in (float("nan"), .3):
         with pytest.raises(ValueError):
             confidence_gate([score])
+
+
+def test_answer_score_matches_causal_lm():
+    import torch
+    from transformers import GPT2Config, GPT2LMHeadModel
+    from solution import answer_token_log_prob
+
+    model = GPT2LMHeadModel(GPT2Config(vocab_size=12, n_embd=8, n_head=1, n_layer=1))
+    prompt = [3, 7, 2]
+    with torch.no_grad():
+        logits = model.eval()(input_ids=torch.tensor([prompt])).logits[0, -1]
+        reference = logits.log_softmax(-1)
+    model.train()
+    token, score = answer_token_log_prob(model, prompt)
+    assert token == int(reference.argmax())
+    assert score == pytest.approx(reference[token].item())
+    other = (token + 1) % 12
+    assert answer_token_log_prob(model, prompt, other) == (other, reference[other].item())
+    with pytest.raises(ValueError):
+        answer_token_log_prob(model, prompt, -1)
+    assert model.training
