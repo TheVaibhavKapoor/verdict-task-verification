@@ -133,21 +133,36 @@ AUROC treats errors as positive. We compute each metric within each task, then a
 
 [Original estimates](results/results.json) · [Replication estimates](results/v2/results.json)
 
-## Use it
+## Solution
 
-For a batch of comparable one-token predictions, route the least confident half to review. This example randomises ties reproducibly. The reported estimates average over ties.
+[Confidence gate and Hugging Face helper](solution/verdict_gate.py) · [Agent skill](solution/skill/SKILL.md) · [Runnable CPU example](solution/agent_example.py)
+
+Use one log probability per answer in a batch of comparable one-token predictions. Higher values indicate greater confidence.
 
 ```python
-import numpy as np
+from solution.verdict_gate import confidence_gate
 
-def review_queue(log_probabilities):
-    scores = np.asarray(log_probabilities)
-    tie = np.random.default_rng(2014).random(len(scores))
-    order = np.lexsort((tie, scores))
-    return order[:len(scores)//2]  # indices for review, lowest log probability first
+accept, review = confidence_gate([-0.1, -1.0, -5.0, -0.2], coverage=0.5)
+print(accept)  # [3, 0]
+print(review)  # [2, 1] — check the least confident first
 ```
 
-Use a trusted calculator or table when available. A rank cannot certify an individual answer.
+Both lists contain original batch indices. The gate accepts the highest-ranked share, rounding the count down. A fixed local seed breaks ties reproducibly. The research tables instead average over tied choices.
+
+### Use it with a causal model
+
+```python
+from solution.verdict_gate import answer_token_log_prob
+
+# With a loaded Hugging Face causal LM and its tokenizer
+prompt_ids = tokenizer.encode("12 + 3 = 15\n21 + 0 = 21\n41 + 2 =")
+token_id, log_prob = answer_token_log_prob(model, prompt_ids)
+answer = tokenizer.decode([token_id]).strip()
+```
+
+Pass the actual generated token ID as the third argument to score an existing answer. For a complete loop, run `python -m solution.agent_example` from the repository root after installation. The example uses GPT-2 small on CPU, defers half the batch and checks those sums with a calculator before reporting completion. It ran in about 20 seconds with cached weights. The first run also downloads the checkpoint.
+
+A rank cannot certify an individual answer. Use an independent check for any required guarantee. See the skill for how to handle unavailable scores and unresolved reviews.
 
 ## Reproduce
 
