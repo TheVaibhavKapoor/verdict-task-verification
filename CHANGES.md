@@ -19,3 +19,9 @@
 
 - Added the Exploratory within-difficulty comparison to the abstract and TL;DR, including the small model’s plus-zero exception. Both limitations sections describe the calibration miss.
 - Updated authorship and citation metadata for Vaibhav Kapoor. The July 29–30 Git dates follow the requested release schedule and preserve the order of work. They are not experiment timestamps.
+
+## Confidence gate and agent example
+
+- Added a standalone gate, a Hugging Face token scoring helper, a CPU calculator example and an agent skill. These additions leave the registered results and protocols unchanged.
+- The executable gate assigns whole items using a fixed tie order. It rounds the acceptance count down so it never exceeds the requested share. The study estimates continue to use fractional boundary ties.
+- The solution commits follow the July 31 release schedule.
