@@ -34,3 +34,35 @@ def confidence_gate(log_probs: Iterable[float], coverage: float = 0.5) -> Decisi
     order.sort(key=scores.__getitem__)
     cutoff = len(order) - math.floor(coverage * len(order))
     return Decision(accept=order[cutoff:], review=order[:cutoff])
+
+
+def answer_token_log_prob(
+    model: PreTrainedModel,
+    prompt_ids: Sequence[int],
+    answer_token_id: int | None = None,
+) -> tuple[int, float]:
+    """Return (token ID, log P(token | prompt)) for a Hugging Face causal LM.
+
+    Use an unpadded prompt encoded with the model's tokenizer. Supply the
+    actual generated answer token ID to score it, or omit it for greedy
+    decoding. Scores use raw model logits before any sampling filters.
+    Runs in evaluation mode and restores the caller's training mode.
+    """
+    import torch
+
+    if len(prompt_ids) == 0:
+        raise ValueError("a nonempty prompt is required")
+    ids = torch.as_tensor(prompt_ids, dtype=torch.long, device=model.device)
+    if ids.ndim != 1:
+        raise ValueError("expected one unpadded prompt")
+    training = model.training
+    try:
+        model.eval()
+        with torch.inference_mode():
+            logits = model(input_ids=ids.unsqueeze(0)).logits[0, -1].float()
+            token = int(logits.argmax()) if answer_token_id is None else answer_token_id
+            if not 0 <= token < logits.numel():
+                raise ValueError("answer token ID outside model vocabulary")
+            return token, float(logits.log_softmax(-1)[token])
+    finally:
+        model.train(training)
