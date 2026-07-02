@@ -4,7 +4,7 @@
 
 **GPT-2’s self-judgement carried signal in the wrong direction.** H1 passes as registered. Original AUROC of .245–.318 means reversed ranking, not near-chance performance. The reversal persisted in a larger replication.
 
-![tests](https://img.shields.io/badge/tests-17%20passed-006c67)
+![tests](https://img.shields.io/badge/tests-24%20passed-006c67)
 [![MIT](https://img.shields.io/badge/license-MIT-183449)](LICENSE)
 [![Colab](https://img.shields.io/badge/Colab-CPU%20demo-orange)](notebooks/verdict_colab_demo.ipynb)
 
