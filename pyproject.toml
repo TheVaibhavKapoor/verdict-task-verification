@@ -9,7 +9,10 @@ requires-python = ">=3.11"
 dynamic = ["dependencies"]
 
 [tool.setuptools]
-packages = ["verdict"]
+packages = ["verdict", "solution"]
+
+[tool.setuptools.package-data]
+solution = ["skill/SKILL.md"]
 
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}
